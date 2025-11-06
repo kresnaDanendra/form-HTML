@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pemesanan Kue (Versi Select)</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    form {
+      background-color: #ffffff;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      width: 420px;
+      font-size: 14px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 20px;
+      color: #1e293b;
+      font-weight: bold;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #334155;
+      font-size: 14px;
+    }
+
+    input[type="text"],
+    textarea,
+    select,
+    input[type="number"],
+    input[type="date"] {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 6px;
+      box-sizing: border-box;
+      font-size: 14px;
+      color: #0f172a;
+      background-color: #fff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 70px;
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 14px;
+      transition: background-color 0.25s;
+    }
+
+    button:hover {
+      background-color: #1e40af;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <h2>Form Pemesanan Kue</h2>
+
+    <label for="nama">Nama Pembeli</label>
+    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda">
+
+    <label for="alamat">Alamat Pembeli</label>
+    <textarea id="alamat" name="alamat" placeholder="Masukkan alamat lengkap Anda"></textarea>
+
+    <label for="tanggal">Tanggal Pemesanan</label>
+    <input type="date" id="tanggal" name="tanggal">
+
+    <label for="kue">Pilih Jenis Kue</label>
+    <select id="kue" name="kue">
+      <option value="">-- Pilih Jenis Kue --</option>
+      <option value="muffin">Muffin</option>
+      <option value="bolu">Bolu</option>
+      <option value="brownis">Brownis</option>
+      <option value="mangkok">Kue Mangkok</option>
+    </select>
+
+    <label for="jumlah">Jumlah Pesanan</label>
+    <input type="number" id="jumlah" name="jumlah" min="1" placeholder="Masukkan jumlah pesanan">
+
+    <button type="submit">Pesan Sekarang</button>
+  </form>
+</body>
+</html>
